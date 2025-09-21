@@ -1,2 +1,4 @@
 # dharshanbr
-this is my first repo
+this is my  git first repo
+<br>
+author brd
